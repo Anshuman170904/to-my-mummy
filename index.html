@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dear Mummy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background: linear-gradient(135deg, #c85c74, #b94d67, #a63d59);
+    min-height:100vh;
+    overflow-x:hidden;
+    color:white;
+    position:relative;
+}
+
+/* MAIN CONTAINER */
+.container{
+    width:100%;
+    max-width:1400px;
+    margin:auto;
+    padding:40px 20px 80px;
+    text-align:center;
+    position:relative;
+}
+
+/* TITLE */
+h1{
+    font-size:95px;
+    margin-top:80px;
+    margin-bottom:30px;
+    color:white;
+
+    text-shadow:
+    0 0 10px rgba(255,255,255,0.8),
+    0 0 20px rgba(255,255,255,0.6),
+    0 0 40px rgba(255,255,255,0.5);
+
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:
+        0 0 10px white,
+        0 0 20px #ffd1dc;
+    }
+
+    to{
+        text-shadow:
+        0 0 20px white,
+        0 0 40px #ffc0cb;
+    }
+}
+
+/* TEXT */
+p{
+    font-size:22px;
+    line-height:1.9;
+    max-width:1000px;
+    margin:auto;
+    margin-bottom:35px;
+    color:#fff5f7;
+}
+
+/* TOP LEFT IMAGE */
+.left-img{
+    position:absolute;
+    top:35px;
+    left:40px;
+
+    width:190px;
+    height:190px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+    border:5px solid white;
+
+    box-shadow:0 0 20px rgba(255,255,255,0.5);
+}
+
+/* TOP RIGHT IMAGE */
+.right-img{
+    position:absolute;
+    top:35px;
+    right:40px;
+
+    width:190px;
+    height:190px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+    border:5px solid white;
+
+    box-shadow:0 0 20px rgba(255,255,255,0.5);
+}
+
+/* BOTTOM CENTER IMAGE */
+.bottom-img{
+    width:260px;
+    height:320px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+    border:5px solid white;
+
+    margin-top:25px;
+
+    box-shadow:0 0 20px rgba(255,255,255,0.5);
+}
+
+/* HEARTS */
+.heart{
+    position:absolute;
+    color:#ff7b98;
+    font-size:24px;
+    animation: float 6s linear infinite;
+    opacity:0.6;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120px);
+        opacity:0;
+    }
+}
+
+/* BIG HEART BACKGROUND */
+.big-heart{
+    position:absolute;
+    width:320px;
+    height:320px;
+    background:rgba(255,255,255,0.05);
+
+    top:280px;
+    left:50%;
+
+    transform:translateX(-50%) rotate(-45deg);
+
+    z-index:-1;
+}
+
+.big-heart::before,
+.big-heart::after{
+    content:'';
+    position:absolute;
+    width:320px;
+    height:320px;
+    background:rgba(255,255,255,0.05);
+    border-radius:50%;
+}
+
+.big-heart::before{
+    top:-160px;
+    left:0;
+}
+
+.big-heart::after{
+    left:160px;
+    top:0;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+
+    h1{
+        font-size:55px;
+        margin-top:220px;
+    }
+
+    p{
+        font-size:18px;
+        padding:0 10px;
+    }
+
+    .left-img,
+    .right-img{
+
+        width:130px;
+        height:130px;
+    }
+
+    .left-img{
+        left:20px;
+    }
+
+    .right-img{
+        right:20px;
+    }
+
+    .bottom-img{
+        width:180px;
+        height:240px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- FLOATING HEARTS -->
+<div class="heart" style="left:5%; animation-delay:0s;">❤</div>
+<div class="heart" style="left:20%; animation-delay:2s;">❤</div>
+<div class="heart" style="left:40%; animation-delay:4s;">❤</div>
+<div class="heart" style="left:60%; animation-delay:1s;">❤</div>
+<div class="heart" style="left:80%; animation-delay:3s;">❤</div>
+
+<div class="container">
+
+    <!-- IMAGES -->
+    <img src="photo1.jpg" class="left-img">
+    <img src="photo2.jpg" class="right-img">
+
+    <!-- HEART -->
+    <div class="big-heart"></div>
+
+    <!-- TITLE -->
+    <h1>Dear Mummy</h1>
+
+    <!-- FIRST TEXT -->
+    <p>
+        Mumma 🫶🏻 you're my role model. Thank you for your guidance,
+        your love, and everything you do for me every single day.
+        Happy Mother’s Day 💐❤️ Thank you for teaching me strength,
+        grace, and kindness 🫠😘
+    </p>
+
+    <!-- SECOND TEXT -->
+    <p>
+        <i>For you Mumma 💞</i>
+    </p>
+
+    <!-- THIRD TEXT -->
+    <p>
+        No matter how many times we argue, how many times I don’t understand you,
+        or how many times I get scolded by you... I still believe you are the best
+        and will always be the greatest mom 🥺💖✨ Even though my words will never
+        be enough to thank you for the huge contribution you’ve made in my life,
+        I want you to know that I am deeply grateful because you are my MOTHER ❤️🧿
+        You are truly the best among the rest.
+    </p>
+
+    <!-- BOTTOM PHOTO -->
+    <img src="photo3.jpg" class="bottom-img">
+
+</div>
+
+<!-- Next Button -->
+<a href="page2.html" class="next-btn">Next ➜</a>
+
+<style>
+.next-btn{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+
+    text-decoration:none;
+
+    background:linear-gradient(45deg,#ff69b4,#ff1493);
+
+    color:white;
+    padding:14px 28px;
+
+    border-radius:40px;
+
+    font-size:1.1rem;
+    font-weight:bold;
+
+    box-shadow:0 0 20px rgba(255,105,180,0.6);
+
+    transition:0.3s;
+
+    z-index:999;
+}
+
+.next-btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 30px rgba(255,105,180,1);
+}
+</style>
+
+</body>
+</html>

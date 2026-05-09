@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Final Page 💖</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+
+    font-family:'Poppins',sans-serif;
+
+    /* FINAL BACKGROUND */
+    background:url("background4.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* Dark Overlay */
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+    z-index:-1;
+}
+
+/* Main Box */
+.container{
+    width:90%;
+    max-width:950px;
+
+    padding:50px 40px;
+
+    background:rgba(255,255,255,0.10);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:35px;
+
+    text-align:center;
+
+    box-shadow:0 0 40px rgba(255,105,180,0.5);
+
+    animation:fadeIn 2s ease;
+}
+
+/* Title */
+.title{
+    font-size:3rem;
+    margin-bottom:35px;
+
+    background:linear-gradient(
+    90deg,
+    #ffd6ea,
+    #ffffff,
+    #ff69b4,
+    #ffffff,
+    #ffd6ea
+    );
+
+    background-size:300%;
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    animation:shine 5s linear infinite;
+}
+
+/* Message */
+.message{
+    color:white;
+
+    font-size:1.3rem;
+
+    line-height:2.2;
+
+    text-shadow:0 0 15px rgba(0,0,0,0.8);
+
+    animation:glow 3s ease-in-out infinite alternate;
+}
+
+/* Final Photo */
+.bottom-photo{
+    margin-top:40px;
+}
+
+.bottom-photo img{
+    width:280px;
+    height:280px;
+
+    object-fit:cover;
+
+    border-radius:30px;
+
+    border:5px solid rgba(255,255,255,0.5);
+
+    box-shadow:0 0 35px rgba(255,105,180,0.7);
+
+    animation:float 4s ease-in-out infinite;
+}
+
+/* Ending Text */
+.end{
+    margin-top:25px;
+
+    font-size:2rem;
+
+    color:white;
+
+    text-shadow:0 0 20px pink;
+
+    animation:pulse 2s infinite;
+}
+
+/* Floating Hearts */
+.hearts span{
+    position:absolute;
+    bottom:-100px;
+
+    font-size:28px;
+
+    animation:hearts 10s linear infinite;
+
+    opacity:0.8;
+}
+
+.hearts span:nth-child(1){
+    left:10%;
+    animation-duration:8s;
+}
+
+.hearts span:nth-child(2){
+    left:30%;
+    animation-duration:11s;
+}
+
+.hearts span:nth-child(3){
+    left:50%;
+    animation-duration:9s;
+}
+
+.hearts span:nth-child(4){
+    left:70%;
+    animation-duration:13s;
+}
+
+.hearts span:nth-child(5){
+    left:90%;
+    animation-duration:7s;
+}
+
+/* Animations */
+@keyframes shine{
+    0%{
+        background-position:-300%;
+    }
+
+    100%{
+        background-position:300%;
+    }
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #fff;
+    }
+
+    to{
+        text-shadow:0 0 25px #ffb6d9;
+    }
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.08);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes hearts{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+.title{
+    font-size:2rem;
+}
+
+.message{
+    font-size:1rem;
+    line-height:2;
+}
+
+.bottom-photo img{
+    width:220px;
+    height:220px;
+}
+
+.end{
+    font-size:1.5rem;
+}
+
+.container{
+    padding:35px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div class="hearts">
+<span>💖</span>
+<span>💕</span>
+<span>💗</span>
+<span>💞</span>
+<span>💓</span>
+</div>
+
+<!-- Main Container -->
+<div class="container">
+
+<h1 class="title">
+For The Best Mother ❤️
+</h1>
+
+<div class="message">
+
+There are millions of ways to say “I love you,” but none of them could ever be enough for everything you’ve done for me ❤️🫡
+<br><br>
+
+You were my very first friend, my biggest supporter, and the safest place I’ve ever known 🥺✨  
+Even when I failed, you still believed in me.  
+Even when I doubted myself, you were always sure of me 🤞🏻💖
+<br><br>
+
+Thank you for every sacrifice you made silently, every prayer you whispered for me, and every single moment you chose my happiness before your own 🫶🏻🌸
+<br><br>
+
+No matter how old I grow, a part of me will always find peace in you.  
+You are not just my mother… you are my hero, my heart, and my home ❤️🧿
+<br><br>
+
+Love always ♾️💗
+
+</div>
+
+<!-- Final Photo -->
+<div class="bottom-photo">
+<img src="finalphoto.jpg">
+</div>
+
+<div class="end">
+The End 💖
+</div>
+
+</div>
+
+<!-- Music -->
+<audio autoplay loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
